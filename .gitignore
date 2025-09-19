@@ -1,0 +1,87 @@
+# Node modules
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Environment files
+.env
+.env.*.local
+
+# Dependency directories (common)
+.pnp/
+.pnp.js
+.pnp.cjs
+
+# Build output
+dist/
+build/
+out/
+.tmp/
+.parcel-cache/
+.cache/
+.vite/
+.next/
+.nuxt/
+/.serverless/
+
+# Coverage reports
+coverage/
+.nyc_output/
+
+# Test output
+jest-cache/
+test-results/
+
+# TypeScript
+*.tsbuildinfo
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+*.code-workspace
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# npm pack output
+*.tgz
+
+# Optional lockfiles (uncomment if you prefer not to commit lockfiles)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Optional: macOS Finder/Trash
+.AppleDouble
+.LSOverride
+
+# Coverage / reports / temporary files
+reports/
+tmp/
+temp/
+
+# ESLint, Prettier caches
+.eslintcache
+.prettiercache
+
+# Other tools
+.stryker-tmp/
+.meteor/local
+.idea/
+.vagrant/
